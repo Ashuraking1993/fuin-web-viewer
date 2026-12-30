@@ -1,3 +1,56 @@
+import {sha256} from '@noble/hashes/sha256'
+function crc(b){
+ let c=-1
+ for(const x of b){c^=x;for(let j=0;j<8;j++)c=(c>>>1)^((c&1)?0xedb88320:0)}
+ return (~c)>>>0
+}
+async function verifyImperial(file,publicKey){
+ const fail=()=>{throw Error('UNVERIFIED SEAL • Missing or invalid FUIN signature. Use the original signed file.')}
+ if(!globalThis.crypto?.subtle)throw Error('Verification requires HTTPS or localhost.')
+ if(file.size<88||file.size>1107296256)fail()
+ const bytes=async b=>new Uint8Array(await b.arrayBuffer())
+ const h=await bytes(file.slice(0,12)),t=await bytes(file.slice(-88))
+ const dv=b=>new DataView(b.buffer,b.byteOffset,b.byteLength)
+ const tag=b=>String.fromCharCode(...b)
+ let raw,sig
+ if(tag(h.slice(0,4))==='RIFF'){
+  if(tag(h.slice(8))!=='WEBP'||dv(h).getUint32(4,true)!==file.size-8)fail()
+  let offset=12,last='',len=0
+  for(let i=0;i<8192;i++){
+   const chunk=await bytes(file.slice(offset,offset+8))
+   if(chunk.length!==8)fail()
+   last=tag(chunk.slice(0,4));len=dv(chunk).getUint32(4,true)
+   const next=offset+8+len+(len&1)
+   if(next===file.size)break
+   if(next>file.size||i===8191)fail()
+   offset=next
+  }
+  if(last==='FUIN'){
+   const pad=len&1
+   if(len<88||(pad&&t[87]!==0))fail()
+   const tail=await bytes(file.slice(file.size-88-pad,file.size-pad))
+   const v=dv(tail)
+   if(v.getUint32(0)!==64||tag(tail.slice(4,8))!=='fuSG'||v.getUint32(72)!==crc(tail.slice(4,72))||v.getBigUint64(76)!==0x49454e44n||v.getUint32(84)!==0xae426082)fail()
+   sig=tail.slice(8,72)
+   dv(h).setUint32(4,file.size-84,true)
+   const size=new Uint8Array(4);dv(size).setUint32(0,len-76,true)
+   raw=new Blob([h,file.slice(12,offset+4),size,file.slice(offset+8,file.size-88-pad),file.slice(-12-pad)])
+  }else{
+   if(last!=='FSIG'||len!==64)fail()
+   dv(h).setUint32(4,file.size-80,true)
+   raw=new Blob([h,file.slice(12,-72)]);sig=t.slice(24)
+  }
+ }else{
+  if(dv(h).getBigUint64(0)!==0x89504e470d0a1a0an||dv(t).getUint32(0)!==64||tag(t.slice(4,8))!=='fuSG'||dv(t).getUint32(72)!==crc(t.slice(4,72))||dv(t).getBigUint64(76)!==0x49454e44n||dv(t).getUint32(84)!==0xae426082)fail()
+  raw=new Blob([file.slice(0,-88),t.slice(76)]);sig=t.slice(8,72)
+ }
+ const hash=sha256.create()
+ for(let i=0;i<raw.size;i+=4194304)hash.update(await bytes(raw.slice(i,i+4194304)))
+ const k=await crypto.subtle.importKey('spki',Uint8Array.from(atob(publicKey),c=>c.charCodeAt(0)),{name:'ECDSA',namedCurve:'P-256'},false,['verify'])
+ const msg=Uint8Array.from([...new TextEncoder().encode('FUIN-V2:'),...hash.digest()])
+ if(!await crypto.subtle.verify({name:'ECDSA',hash:'SHA-256'},k,sig,msg))fail()
+ return raw
+}
 import {decode,fragmentInfo,assemble,entries,link} from './codec'
 import records from './codex.json'
 const $=id=>document.getElementById(id),say=(id,t)=>$(id).textContent=t,art=ARTWORK
@@ -278,10 +331,10 @@ async function openFiles(files){
    const label='Checking seal '+(j+1)+' of '+files.length
    say('msg',label+'…')
    try{
-    const item=await decode(f,p=>say('msg',label+' · '+Math.round(100*p)+'%'))
+    const original=await verifyImperial(f,'MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAExdEeusYfMWJhjm9VWhmn4mSNRWGRo1zrEzw5Ovs9BNZExGwByzdNcIoe5LAt/YphirPjeDt7/oB+TlTu7DilVQ==');const item=await decode(original,p=>say('msg',label+' · '+Math.round(100*p)+'%'))
     if(item.name==='FUIN-FRAGMENT-V1.part')await acceptPart(item)
     else if(session||files.length>1)throw Error('Choose a fragment of the same set or open a single seal separately.')
-    else await display(item,files,false)
+    else {await display(item,files,false);say('label','✓ Verified FUIN · '+$('label').textContent)}
    }catch(e){errors.push(clean(f.name)+' — '+(e instanceof RangeError?'Invalid or incomplete seal.':e.message))}
   }
   if(session&&session.pieces.size===session.set.count){
@@ -333,3 +386,5 @@ $('files').onchange=e=>{openFiles([...e.target.files]);e.target.value=''}
 window.ondragover=e=>{e.preventDefault();document.body.classList.add('drag')}
 window.ondragleave=()=>document.body.classList.remove('drag')
 window.ondrop=e=>{e.preventDefault();window.ondragleave();openFiles([...e.dataTransfer.files])}
+
+$('choose').title='FUIN V2.1 · Signature required';
