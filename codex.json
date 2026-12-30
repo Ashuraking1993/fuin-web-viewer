@@ -1,0 +1,596 @@
+{
+  "seal_egypt_apis": {
+    "name": "Apis",
+    "origin": "Egyptian Mythology",
+    "title": "Bull of the Shrine",
+    "element": "Earth",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "The bull stamps once. Beneath the temple floor, a buried chamber opens."
+  },
+  "seal_egypt_haroeris": {
+    "name": "Haroeris",
+    "origin": "Egyptian Mythology",
+    "title": "Falcon of the Horizon",
+    "element": "Sky",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "His shadow crosses the river before the first boat leaves its mooring."
+  },
+  "seal_egypt_neith": {
+    "name": "Neith",
+    "origin": "Egyptian Mythology",
+    "title": "Weaver of Arrows",
+    "element": "Thread",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "She ties a red thread to an arrow and sends it through the eye of a distant lock."
+  },
+  "seal_egypt_nephthys": {
+    "name": "Nephthys",
+    "origin": "Egyptian Mythology",
+    "title": "Keeper of the Veil",
+    "element": "Dusk",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "At sunset she draws a veil over the names carved into the western gate."
+  },
+  "seal_egypt_amun_ra": {
+    "name": "Amun-Ra",
+    "origin": "Egyptian Mythology",
+    "title": "The Hidden Sun",
+    "element": "Sun",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "A beam slips between two pillars and reveals a second sun in the stone."
+  },
+  "seal_egypt_khonsu": {
+    "name": "Khonsu",
+    "origin": "Egyptian Mythology",
+    "title": "Traveler of the Night",
+    "element": "Moon",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "Each night he ferries a silver lantern across the rooftops of Thebes."
+  },
+  "seal_egypt_maat": {
+    "name": "Ma’at",
+    "origin": "Egyptian Mythology",
+    "title": "Lady of the Feather",
+    "element": "Balance",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "Her feather tips the scales when a single word in a sealed oath changes."
+  },
+  "seal_egypt_khepri": {
+    "name": "Khepri",
+    "origin": "Egyptian Mythology",
+    "title": "Bearer of Dawn",
+    "element": "Dawn",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "A scarab rolls the last star of night into the new sun."
+  },
+  "seal_egypt_anubis": {
+    "name": "Anubis",
+    "origin": "Egyptian Mythology",
+    "title": "Warden of the Threshold",
+    "element": "Shadow",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "He knows every footstep in the tomb, including the one that never returned."
+  },
+  "seal_egypt_ra": {
+    "name": "Ra",
+    "origin": "Egyptian Mythology",
+    "title": "Captain of the Solar Barque",
+    "element": "Sun",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "At dawn his vessel brings a sealed message back from the depths of night."
+  },
+  "seal_egypt_horus": {
+    "name": "Horus",
+    "origin": "Egyptian Mythology",
+    "title": "Falcon King",
+    "element": "Sky",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "From high above the delta he spots a broken seal in a field of gold."
+  },
+  "seal_egypt_isis": {
+    "name": "Isis",
+    "origin": "Egyptian Mythology",
+    "title": "Mistress of Magic",
+    "element": "Magic",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "She gathers scattered pieces of a spell and speaks them in the only order that heals."
+  },
+  "seal_egypt_osiris": {
+    "name": "Osiris",
+    "origin": "Egyptian Mythology",
+    "title": "Lord of Renewal",
+    "element": "Life",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "Where his staff meets dry earth, green shoots trace the outline of a door."
+  },
+  "seal_egypt_set": {
+    "name": "Set",
+    "origin": "Egyptian Mythology",
+    "title": "Rider of the Red Storm",
+    "element": "Sand",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "He hides a caravan inside a storm and leaves its tracks a valley away."
+  },
+  "seal_egypt_sobek": {
+    "name": "Sobek",
+    "origin": "Egyptian Mythology",
+    "title": "Guardian of the River",
+    "element": "Water",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "His eyes break the surface beside the only safe crossing."
+  },
+  "seal_egypt_thoth": {
+    "name": "Thoth",
+    "origin": "Egyptian Mythology",
+    "title": "Scribe of Secrets",
+    "element": "Ink",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "The last page of his book records the names of those who tried to erase it."
+  },
+  "seal_egypt_sekhmet": {
+    "name": "Sekhmet",
+    "origin": "Egyptian Mythology",
+    "title": "Lioness of the Sun",
+    "element": "Fire",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "Heat rises from her shield until the desert mirrors an army of lionesses."
+  },
+  "seal_egypt_bastet": {
+    "name": "Bastet",
+    "origin": "Egyptian Mythology",
+    "title": "Watch of the Courtyard",
+    "element": "Moon",
+    "collection": "Egyptian Pantheon",
+    "rarity": "Mythical",
+    "lore": "A bronze bell rings once when she passes through a locked house."
+  },
+  "seal_link_raijin": {
+    "name": "Raijin",
+    "origin": "Japanese Mythology",
+    "title": "Drummer of Thunder",
+    "element": "Thunder",
+    "collection": "Kami",
+    "rarity": "Mythical",
+    "lore": "The final drumbeat echoes inside a sealed letter long after the storm."
+  },
+  "seal_link_amaterasu": {
+    "name": "Amaterasu",
+    "origin": "Japanese Mythology",
+    "title": "Light of Heaven",
+    "element": "Sun",
+    "collection": "Kami",
+    "rarity": "Mythical",
+    "lore": "Her mirror catches the dawn and sends it down a corridor of closed doors."
+  },
+  "seal_link_tsukuyomi": {
+    "name": "Tsukuyomi",
+    "origin": "Japanese Mythology",
+    "title": "Lord of Moonlight",
+    "element": "Moon",
+    "collection": "Kami",
+    "rarity": "Mythical",
+    "lore": "He reads the silver script that appears only on still water."
+  },
+  "seal_link_izanami": {
+    "name": "Izanami",
+    "origin": "Japanese Mythology",
+    "title": "Queen of the Hidden Land",
+    "element": "Shadow",
+    "collection": "Kami",
+    "rarity": "Mythical",
+    "lore": "Beyond the last stone gate she keeps the voices of forgotten travelers."
+  },
+  "seal_link_benzaiten": {
+    "name": "Benzaiten",
+    "origin": "Japanese Mythology",
+    "title": "Lady of the Strings",
+    "element": "Sound",
+    "collection": "Kami",
+    "rarity": "Mythical",
+    "lore": "One plucked string carries a message across a lake without stirring the reeds."
+  },
+  "seal_link_bishamonten": {
+    "name": "Bishamonten",
+    "origin": "Japanese Mythology",
+    "title": "Guardian of the North",
+    "element": "Steel",
+    "collection": "Kami",
+    "rarity": "Mythical",
+    "lore": "His spear casts a shadow that points toward the treasure under his watch."
+  },
+  "seal_link_fujin": {
+    "name": "Fujin",
+    "origin": "Japanese Mythology",
+    "title": "Bearer of Winds",
+    "element": "Wind",
+    "collection": "Kami",
+    "rarity": "Mythical",
+    "lore": "He loosens the knot of his wind bag just enough to carry a whisper."
+  },
+  "seal_link_hachiman": {
+    "name": "Hachiman",
+    "origin": "Japanese Mythology",
+    "title": "Divine Archer",
+    "element": "Steel",
+    "collection": "Kami",
+    "rarity": "Mythical",
+    "lore": "An arrow planted in the earth marks the boundary of his protection."
+  },
+  "seal_link_inari": {
+    "name": "Inari",
+    "origin": "Japanese Mythology",
+    "title": "Guardian of the Harvest",
+    "element": "Rice",
+    "collection": "Kami",
+    "rarity": "Mythical",
+    "lore": "A fox walks between the rice rows carrying a key beneath its tongue."
+  },
+  "seal_link_izanagi": {
+    "name": "Izanagi",
+    "origin": "Japanese Mythology",
+    "title": "Maker of Islands",
+    "element": "Creation",
+    "collection": "Kami",
+    "rarity": "Mythical",
+    "lore": "A drop falls from his spear and rises from the sea as an island."
+  },
+  "seal_link_ryujin": {
+    "name": "Ryujin",
+    "origin": "Japanese Mythology",
+    "title": "Dragon King of the Sea",
+    "element": "Tide",
+    "collection": "Kami",
+    "rarity": "Mythical",
+    "lore": "He turns a jewel in his palm and the tide uncovers a path to his palace."
+  },
+  "seal_link_susanoo": {
+    "name": "Susanoo",
+    "origin": "Japanese Mythology",
+    "title": "Blade of the Storm",
+    "element": "Storm",
+    "collection": "Kami",
+    "rarity": "Mythical",
+    "lore": "A blade flashes through rain and a hidden road appears between the waves."
+  },
+  "seal_china_baihu": {
+    "name": "Baihu",
+    "origin": "Chinese Mythology",
+    "title": "White Tiger of the West",
+    "element": "Metal",
+    "collection": "Chinese Beasts",
+    "rarity": "Legendary",
+    "lore": "His pale stripes gleam like blades as the western stars take their places."
+  },
+  "seal_china_chang_e": {
+    "name": "Chang’e",
+    "origin": "Chinese Mythology",
+    "title": "Lady of the Moon",
+    "element": "Moon",
+    "collection": "Celestial Court",
+    "rarity": "Mythical",
+    "lore": "She watches a single lamp on Earth through the window of her lunar palace."
+  },
+  "seal_china_erlang": {
+    "name": "Erlang Shen",
+    "origin": "Chinese Mythology",
+    "title": "The Third Eye",
+    "element": "Sight",
+    "collection": "Celestial Court",
+    "rarity": "Mythical",
+    "lore": "His third eye follows the one shadow moving against the sun."
+  },
+  "seal_china_fenghuang": {
+    "name": "Fenghuang",
+    "origin": "Chinese Mythology",
+    "title": "Bird of Harmony",
+    "element": "Light",
+    "collection": "Chinese Beasts",
+    "rarity": "Legendary",
+    "lore": "When its five colors meet in flight, the bells of rival cities ring together."
+  },
+  "seal_china_guanyu": {
+    "name": "Guan Yu",
+    "origin": "Chinese Mythology",
+    "title": "Keeper of the Oath",
+    "element": "Steel",
+    "collection": "Celestial Court",
+    "rarity": "Mythical",
+    "lore": "He guards a letter bearing the signatures of three sworn brothers."
+  },
+  "seal_china_mazu": {
+    "name": "Mazu",
+    "origin": "Chinese Mythology",
+    "title": "Guide of Sailors",
+    "element": "Sea",
+    "collection": "Celestial Court",
+    "rarity": "Mythical",
+    "lore": "A red lantern on a distant rock leads the last fishing boat home."
+  },
+  "seal_china_pixiu_v2": {
+    "name": "Pixiu",
+    "origin": "Chinese Mythology",
+    "title": "Guardian of Treasure",
+    "element": "Gold",
+    "collection": "Chinese Beasts",
+    "rarity": "Legendary",
+    "lore": "A stolen coin grows heavier with every step away from its guardian."
+  },
+  "seal_china_qilin_v2": {
+    "name": "Qilin",
+    "origin": "Chinese Mythology",
+    "title": "Herald of Peace",
+    "element": "Jade",
+    "collection": "Chinese Beasts",
+    "rarity": "Legendary",
+    "lore": "It crosses a meadow without bending a single blade of grass."
+  },
+  "seal_china_wukong": {
+    "name": "Sun Wukong",
+    "origin": "Chinese Mythology",
+    "title": "Great Sage of the Clouds",
+    "element": "Cloud",
+    "collection": "Celestial Court",
+    "rarity": "Mythical",
+    "lore": "He leaves a double at the gate while his true form slips through as a sparrow."
+  },
+  "seal_china_qinglong": {
+    "name": "Qinglong",
+    "origin": "Chinese Mythology",
+    "title": "Azure Dragon of the East",
+    "element": "Wood",
+    "collection": "Chinese Beasts",
+    "rarity": "Legendary",
+    "lore": "Spring follows his coils over the eastern hills and wakes the orchard."
+  },
+  "seal_china_xuanwu": {
+    "name": "Xuanwu",
+    "origin": "Chinese Mythology",
+    "title": "Black Guardian of the North",
+    "element": "Water",
+    "collection": "Chinese Beasts",
+    "rarity": "Legendary",
+    "lore": "The serpent keeps watch while the tortoise carries a winter sky on its shell."
+  },
+  "seal_greek_zeus": {
+    "name": "Zeus",
+    "origin": "Greek Mythology",
+    "title": "Lord of Olympus",
+    "element": "Lightning",
+    "collection": "Olympian",
+    "rarity": "Mythical",
+    "lore": "A flash above Olympus reveals an oath etched across the clouds."
+  },
+  "seal_greek_athena": {
+    "name": "Athena",
+    "origin": "Greek Mythology",
+    "title": "Goddess of Wisdom",
+    "element": "Wisdom",
+    "collection": "Olympian",
+    "rarity": "Mythical",
+    "lore": "She studies a city from its highest tower and finds the gate no army can see."
+  },
+  "seal_greek_hades": {
+    "name": "Hades",
+    "origin": "Greek Mythology",
+    "title": "Lord of the Underworld",
+    "element": "Shadow",
+    "collection": "Underworld",
+    "rarity": "Mythical",
+    "lore": "The keys at his belt open every gate below except the one he sealed himself."
+  },
+  "seal_greek_ares": {
+    "name": "Ares",
+    "origin": "Greek Mythology",
+    "title": "God of War",
+    "element": "Fire",
+    "collection": "Olympian",
+    "rarity": "Mythical",
+    "lore": "His shield still rings with the first blow of a battle fought centuries ago."
+  },
+  "seal_greek_poseidon": {
+    "name": "Poseidon",
+    "origin": "Greek Mythology",
+    "title": "King of the Sea",
+    "element": "Sea",
+    "collection": "Olympian",
+    "rarity": "Mythical",
+    "lore": "He raises his trident and a sunken archive stands briefly above the waves."
+  },
+  "seal_greek_artemis": {
+    "name": "Artemis",
+    "origin": "Greek Mythology",
+    "title": "Goddess of the Hunt",
+    "element": "Moon",
+    "collection": "Olympian",
+    "rarity": "Mythical",
+    "lore": "A white stag pauses beneath the moon. Artemis lowers her bow and follows it to a hidden spring."
+  },
+  "seal_greek_cerberus": {
+    "name": "Cerberus",
+    "origin": "Greek Mythology",
+    "title": "Hound of the Underworld",
+    "element": "Ember",
+    "collection": "Greek Beasts",
+    "rarity": "Legendary",
+    "lore": "One head watches the gate, one the road, and one the shadows behind you."
+  },
+  "seal_greek_chimera": {
+    "name": "Chimera",
+    "origin": "Greek Mythology",
+    "title": "Guardian of the Summit",
+    "element": "Sunrise",
+    "collection": "Greek Beasts",
+    "rarity": "Legendary",
+    "lore": "As dawn reaches the ridge, three voices sound from a single silhouette."
+  },
+  "seal_greek_griffin": {
+    "name": "Griffin",
+    "origin": "Greek Mythology",
+    "title": "Sentinel of the Peaks",
+    "element": "Wind",
+    "collection": "Greek Beasts",
+    "rarity": "Legendary",
+    "lore": "Its wings shelter a nest lined with keys from vanished kingdoms."
+  },
+  "seal_greek_hydra": {
+    "name": "Hydra",
+    "origin": "Greek Mythology",
+    "title": "Serpent of the Marsh",
+    "element": "Venom",
+    "collection": "Greek Beasts",
+    "rarity": "Legendary",
+    "lore": "Each head remembers a different turn in the path through the reeds."
+  },
+  "seal_greek_minotaur": {
+    "name": "Minotaur",
+    "origin": "Greek Mythology",
+    "title": "Heart of the Labyrinth",
+    "element": "Stone",
+    "collection": "Greek Beasts",
+    "rarity": "Legendary",
+    "lore": "He feels a stranger enter through the faint tremor of a distant wall."
+  },
+  "seal_greek_pegasus": {
+    "name": "Pegasus",
+    "origin": "Greek Mythology",
+    "title": "Winged Steed",
+    "element": "Sky",
+    "collection": "Greek Beasts",
+    "rarity": "Legendary",
+    "lore": "One hoof strikes the mountaintop and a spring bursts through the rock."
+  },
+  "seal_founder_silver_moon": {
+    "name": "Silver Moon",
+    "origin": "FUIN Originals",
+    "title": "The First Witness",
+    "element": "Moonlight",
+    "collection": "Founder's Edition",
+    "rarity": "Cosmically Rare",
+    "lore": "She set the first seal beneath a winter moon. Its reflection still hangs above the valley."
+  },
+  "seal_founder_amethyst": {
+    "name": "Amethyst",
+    "origin": "FUIN Originals",
+    "title": "Mistress of Wisteria",
+    "element": "Twilight",
+    "collection": "Founder's Edition",
+    "rarity": "Cosmically Rare",
+    "lore": "Each lantern on her pond holds a promise. She lights a new one whenever a founder returns."
+  },
+  "seal_founder_xiao_bai": {
+    "name": "Xiao Bai",
+    "origin": "FUIN Originals",
+    "title": "Heir of the Ruby Court",
+    "element": "Ruby",
+    "collection": "Founder's Edition",
+    "rarity": "Cosmically Rare",
+    "lore": "The mark on her brow matches the royal seal. Only she knows which was made first."
+  },
+  "seal_photo": {
+    "name": "Kitsune",
+    "origin": "Japanese Folklore",
+    "title": "Keeper of Reflections",
+    "element": "Foxfire",
+    "collection": "Beasts",
+    "rarity": "Legendary",
+    "lore": "A fox hides a fleeting moment in each of its tails."
+  },
+  "seal_video": {
+    "name": "Seiryū",
+    "origin": "Japanese Folklore",
+    "title": "Dragon of Motion",
+    "element": "Water",
+    "collection": "Beasts",
+    "rarity": "Legendary",
+    "lore": "A river runs through its scales, carrying every moment in sequence."
+  },
+  "seal_audio": {
+    "name": "Suzaku",
+    "origin": "Japanese Folklore",
+    "title": "Vermilion Song",
+    "element": "Flame",
+    "collection": "Beasts",
+    "rarity": "Legendary",
+    "lore": "Its feathers tremble with the last note of a song the valley has forgotten."
+  },
+  "seal_document": {
+    "name": "Yatagarasu",
+    "origin": "Japanese Folklore",
+    "title": "Guide of the Written Path",
+    "element": "Ink",
+    "collection": "Beasts",
+    "rarity": "Legendary",
+    "lore": "The crow follows a trail of ink across a page that looks empty at dawn."
+  },
+  "seal_archive": {
+    "name": "Genbu",
+    "origin": "Japanese Folklore",
+    "title": "Keeper of Many Rooms",
+    "element": "Earth",
+    "collection": "Beasts",
+    "rarity": "Legendary",
+    "lore": "Each tile on its shell opens into a chamber filled with smaller treasures."
+  },
+  "seal_apk": {
+    "name": "Raijū",
+    "origin": "Japanese Folklore",
+    "title": "Beast of Thunder",
+    "element": "Lightning",
+    "collection": "Beasts",
+    "rarity": "Legendary",
+    "lore": "A spark sleeps in its claws until the storm calls it awake."
+  },
+  "seal_founder_astra": {
+    "name": "Astra",
+    "origin": "FUIN Originals",
+    "title": "Keeper of the North Star",
+    "element": "Starlight",
+    "collection": "Founder's Edition",
+    "rarity": "Cosmically Rare",
+    "lore": "Astra bound her eyes with white feathers so she could hear the stars turn. When a seal loses its way, she sets her compass to the heartbeat of its maker."
+  },
+  "seal_founder_kagura": {
+    "name": "Kagura",
+    "title": "Keeper of the Crimson Veil",
+    "element": "Sakura",
+    "lore": "Beneath her crimson parasol, Kagura walks between the mortal world and the realm of forgotten spirits. Each falling cherry blossom carries a secret entrusted to her blade, sealed for eternity beneath the moonlight.",
+    "origin": "FUIN Originals",
+    "rarity": "Cosmically Rare",
+    "collection": "Founder's Edition"
+  },
+  "seal_founder_hou_linger": {
+    "name": "Hou Linger",
+    "title": "Mistress of the Jade Veil",
+    "element": "Jade",
+    "lore": "Deep within the emerald bamboo sanctuary, Hou Linger guards the memories of fallen immortals. With a single stroke of her sacred peacock feather, she can conceal a secret from the eyes of heaven itself.",
+    "origin": "FUIN Originals",
+    "rarity": "Cosmically Rare",
+    "collection": "Founder's Edition"
+  },
+  "seal_founder_aurelia": {
+    "name": "Aurelia",
+    "title": "Keeper of the First Dawn",
+    "element": "Dawn",
+    "lore": "Born from the first ray of sunlight that pierced the eternal darkness, Aurelia watches over the celestial gates. Within her golden crown rests the light of creation, capable of awakening seals forgotten by time.",
+    "origin": "FUIN Originals",
+    "rarity": "Cosmically Rare",
+    "collection": "Founder's Edition"
+  }
+}

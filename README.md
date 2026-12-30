@@ -1,0 +1,10 @@
+# FUIN Desktop Viewer
+Open the included index.html in current desktop Chrome or Edge. No installation or connection required. Reveal Seal accepts drag and drop or file selection. Select all fragments in one batch. Click the seal or press F to flip. Use the arrows or swipe to browse. Enlarge shows the original artwork. View Codex shows lore and a flippable card. Save original downloads the checked payload. Save seal keeps the input image with its embedded data. When opening a group, select a member for individual preview and save. Link seals display the URL as text.
+
+## Scope
+The reader targets the Android LargePng PNG and WebP containers including smart deflate, FUIN-FRAGMENT-V1, and clean 1200px DivineGlyph or embedded QR links. Damaged link glyphs have no Reed–Solomon correction here. Legacy RGB FUIN01, live QR streams and camera scans are outside this build. Plain cover images may match a guardian but cannot restore missing data. Cover identification compares central artwork samples to the local library. It is approximate and does not authenticate a guardian or sender. Integrity checks detect payload corruption. Only open files from trusted sources.
+
+Images, audio, video and PDF preview depend on browser support. Text preview is limited to 64 KiB. Other formats can be saved. ZIP listing supports ordinary archives of up to 100 entries. Individual extraction supports unencrypted stored/deflated entries up to 256 MiB. Save larger archives whole. Processing runs in browser memory. Large seals and fragment sets may exceed available memory. Use the Android app for those.
+
+## Build and update
+Run npm run dev for a local server. Open the URL printed in the terminal. To edit, use Node 22 or later. Run npm ci then npm run dev and refresh after edits. For a standalone build run npm run build. Output is index.html, ready for local use or static hosting. Add an entry to codex.json and a corresponding square art/KEY.webp, using the Android drawable name for KEY. Optional variants/KEY.webp provides an alternate recognition reference. Rebuild after changes. No backend or file uploads. Hosting makes all bundled artwork and lore public.

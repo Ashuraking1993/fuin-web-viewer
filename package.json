@@ -1,0 +1,12 @@
+{
+  "dependencies": {
+    "@noble/hashes": "^1.8.0",
+    "esbuild": "^0.28.2",
+    "jsqr": "^1.4.0"
+  },
+  "scripts": {
+    "dev": "node dev.cjs",
+    "build": "node build.cjs",
+    "start": "node dev.cjs"
+  }
+}

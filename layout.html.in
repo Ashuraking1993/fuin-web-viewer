@@ -1,0 +1,118 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data: blob:; media-src blob:; frame-src blob:; object-src blob:; base-uri 'none'; form-action 'none'">
+<title>FUIN · Seal Viewer</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#fff3d8;background:radial-gradient(ellipse at 25% 42%,#38241770,transparent 49%),#0c0b0b;font:15px/1.55 system-ui;min-height:100vh}body:before{content:'';position:fixed;inset:0;pointer-events:none;background:repeating-linear-gradient(125deg,#fff1bd03 0 1px,transparent 1px 5px);z-index:-1}header,nav,.brand,footer,.row,.controls,.status{display:flex;align-items:center;gap:18px}header,footer{justify-content:space-between;padding:0 5%;border-bottom:1px solid #98723c55;background:#100f0de8;height:82px}.brand{font: bold 29px Georgia;letter-spacing:6px;color:#ffdb90;gap:12px}.seal{background:#8c1c14;border:1px solid #ffce78;box-shadow:inset 0 0 0 3px #681007;padding:5px 6px;color:#ffdb90;font:18px/1.05 serif;letter-spacing:0;border-radius:5px}button,input,select{background:#201c17;border:1px solid #715633;color:#f4dfb4;padding:11px 17px;border-radius:9px;font:inherit;cursor:pointer}button:hover,button:focus-visible{border-color:#ffda85;color:#ffda85;background:#332619}button:disabled{opacity:.5;cursor:wait}nav button{background:none;border:0;border-radius:0;color:#baae9b;height:81px;padding-inline:19px}nav .on{border-bottom:2px solid #efbe66;color:#ffda8e;background:linear-gradient(transparent,#e9ac3312)}.status{gap:8px;font-size:13px;color:#bfb6a6}.status:before{content:'';width:7px;height:7px;border-radius:100%;background:#8cc59a;box-shadow:0 0 9px #80e79888}main{max-width:1330px;margin:auto;padding:0 5%}#reveal{display:grid;grid-template-columns:1.08fr 1fr;gap:6%;align-items:center;min-height:calc(100vh - 146px);padding:50px 0}.gallery{text-align:center;min-width:0}.stage{height:clamp(290px,30vw,415px);display:grid;place-items:center;position:relative;isolation:isolate;perspective:1000px}.stage:before{content:'';position:absolute;width:85%;aspect-ratio:1;border:1px solid #c195483b;border-radius:50%;box-shadow:0 0 0 12px #d48d1905,0 0 0 13px #ba963325;background:radial-gradient(#ce892b4a,transparent 70%);z-index:-2}.stage button{width:min(74%,clamp(290px,30vw,415px));height:auto!important;padding:0;position:absolute;height:100%;aspect-ratio:1;max-width:74%;border-radius:13px;overflow:hidden;background:black;box-shadow:0 18px 42px #000a;border-color:#c69a52;transition:transform .25s}.stage img{width:100%;height:100%;display:block;object-fit:contain}.stage .side{filter:brightness(.58);z-index:-1;transform:translateX(-24%) rotate(-10deg) scale(.8)}.stage #right{transform:translateX(24%) rotate(10deg) scale(.8)}.stage .side:hover{filter:brightness(.9)}#hero:after{content:'';position:absolute;inset:0;background:linear-gradient(115deg,transparent 33%,#ffcb610f,#92f1ff29,#ffb7ea10,transparent 64%);background-size:350% 100%;animation:shine 8s infinite;pointer-events:none}@keyframes shine{0%,25%{background-position:100%}75%,100%{background-position:0%}}.controls{justify-content:center;margin:32px auto 0;gap:24px}.controls button{border-radius:100%;width:40px;height:40px;padding:0;font:26px Georgia}.controls div{min-width:190px}h1,h2,h3{font-family:Georgia,serif;font-weight:400;line-height:1.1;margin:.28em 0}h1{font-size:clamp(40px,4.3vw,64px)}h2{font-size:32px}h3{font-size:25px}small,.eyebrow{color:#e2b86c;font:bold 11px/1.6 system-ui;text-transform:uppercase;letter-spacing:2px}.eyebrow:before{content:'◆';margin-right:10px}p,footer,span{color:#bdb3a5}p{margin:12px 0 24px}.drop{border:1px dashed #9f7946;border-radius:17px;background:linear-gradient(150deg,#241e17cc,#131211);padding:35px 18px;text-align:center}.drop svg{width:50px;stroke:#efc477;fill:none;stroke-width:1.35;margin-bottom:10px}.drop p{font-size:14px;margin:9px 0 22px}.gold{background:linear-gradient(110deg,#c88c34,#ffe4a1,#d99d45);font-weight:650;color:#221502;border:1px solid #f5cc81;padding:13px 30px}.gold:hover{background:#ffe3a3;color:#241604}.drag .drop,.drag #result{outline:2px solid gold}footer{border-top:1px solid #84633455;border-bottom:none;height:64px;font-size:13px}#codex{padding:42px 0;min-height:80vh}.row{flex-wrap:wrap;margin:18px 0;gap:10px}input{flex:1;min-width:140px;cursor:text}#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(185px,1fr));gap:20px}#grid button{padding:8px 8px 14px;background:#181510}#grid img{width:100%;border-radius:6px}#grid small{font-size:10px}#grid h3{font-size:21px}dialog{color:inherit;background:#161411;border:1px solid #ae8848;border-radius:18px;padding:34px;width:min(850px,94%)}dialog::backdrop{background:#000c;backdrop-filter:blur(8px)}#close{position:absolute;right:10px;top:10px;padding:4px 11px}.detail{display:grid;align-items:center;grid-template-columns:1fr 1fr;gap:32px}.detail img{width:100%}#part>*,#preview>*{max-width:100%;max-height:50vh}#part iframe,#preview iframe{width:100%;height:48vh;border:0}pre{white-space:pre-wrap;overflow:auto}#result,#preview,#body{overflow-wrap:anywhere;min-width:0}#result,#entries{padding:18px;background:#171511;border:1px solid #60482e;border-radius:14px}#entries{max-height:190px;overflow:auto;padding:4px}#entries button{display:block;width:100%;text-align:left}#entries:empty,[hidden]{display:none!important}#msg{color:#ffcd96;margin:12px 0}.plain{border:none;background:none;text-decoration:underline;text-underline-offset:4px;padding:5px}#result h3{margin:12px 0}.row span{margin-left:auto}#artName{letter-spacing:1px}#info{margin-top:7px;color:#e0c392}#drop{min-width:0}
+@media(max-width:850px){#reveal{grid-template-columns:1fr;gap:24px;max-width:520px;margin:auto}.stage{height:min(70vw,350px)}.stage button{width:min(70vw,350px)}.status{display:none}.detail{grid-template-columns:1fr}.brand{font-size:19px;letter-spacing:2px}nav{gap:0}nav button{padding:7px;font-size:13px}footer{height:auto;padding:15px}.controls{gap:8px}.controls div{min-width:155px}#grid{grid-template-columns:1fr 1fr;gap:9px}select{max-width:100%}}
+@media(prefers-reduced-motion:reduce){#hero:after{animation:none;display:none}}
+main{max-width:1520px}#reveal{grid-template-columns:1.42fr 1fr;gap:5%}
+.gallery{container-type:inline-size;background:radial-gradient(ellipse,#cb823320,transparent 68%)}
+.deckbar,.actions{display:flex;align-items:center;justify-content:center;gap:12px}
+.deckbar{margin-bottom:24px;gap:20px}.deckbar:before,.deckbar:after{content:'';width:9%;height:1px;background:#876334}
+.deckbar button,.actions button{font-size:14px;background:#191613;border:1px solid #765835;border-radius:22px;padding:8px 16px;color:#f2d39a;text-decoration:none}
+.deckbar button:hover,.actions button:hover{border-color:#fcd078;background:#382716}
+.deckbar button[aria-pressed=true]{color:#ffda83;border-color:#ac854c}
+.stage{perspective:none;display:flex;justify-content:center;height:min(67cqw,500px);touch-action:pan-y;user-select:none}
+.stage:before{width:min(79%,570px);opacity:.65}
+button.card,.stage button.card{display:block;position:relative;aspect-ratio:1/1.1;width:100%;height:auto!important;padding:0;border:0;background:transparent;overflow:visible;box-shadow:none;perspective:1100px;touch-action:pan-y;transition:transform .48s cubic-bezier(.2,.72,.28,1),filter .4s;isolation:isolate}
+.stage button.card{position:absolute;width:min(60cqw,452px);z-index:3}
+.stage .card.side{z-index:2;transform:translateX(calc(var(--sign)*44%)) rotateY(calc(var(--sign)*-34deg)) scale(.83);filter:brightness(.59)}
+.stage .card[data-pos^="-"]{--sign:-1}.stage .card[data-pos="1"],.stage .card[data-pos="2"]{--sign:1}
+.stage .card:is([data-pos="-2"],[data-pos="2"]){z-index:1;transform:translateX(calc(var(--sign)*62%)) rotateY(calc(var(--sign)*-44deg)) scale(.68);filter:brightness(.37)}
+.stage .card.side:hover{filter:brightness(.88)}
+.rotate{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .58s cubic-bezier(.22,.62,.27,1);transform:rotateX(var(--rx,0deg)) rotateY(calc(var(--flip,0deg) + var(--ry,0deg)))}
+.turned{--flip:180deg}
+.reverse,.front{position:absolute;inset:0;border-radius:12px;backface-visibility:hidden;overflow:hidden;border:1px solid #efc270;box-shadow:0 12px 28px #000b,0 0 16px #ffb93724;background:#100d0a}
+.card img,.stage .card img{display:block;width:100%;height:100%;object-fit:fill}
+.reverse{transform:rotateY(180deg)}
+#hero:after{display:none}
+.front:after{content:'';position:absolute;inset:0;mix-blend-mode:screen;background:linear-gradient(115deg,transparent 34%,#ffbe580e,#9fefeb25,#fab2fe18,#fff7bc24,transparent 66%);background-size:350% 100%;animation:shine 7s ease-in-out infinite}
+.card:hover .front:after{animation:none;background-position:var(--light,50%) 0}
+.reverse:after{content:'';position:absolute;left:19%;top:19%;width:60%;aspect-ratio:1;border-radius:50%;border:2px solid #fff2ae;box-shadow:inset 0 0 26px #ffae23,0 0 25px #ffa922;animation:pulse 1.8s ease-in-out infinite alternate}
+.card i{position:absolute;width:3px;height:3px;border-radius:50%;background:#ffe9ad;box-shadow:0 0 7px 2px #fcb347;opacity:0;animation:rise 4s linear infinite}
+.reverse i{left:49%;top:47%;animation:orbit 2s linear infinite}
+@keyframes orbit{0%{transform:rotate(var(--a)) translateX(min(18cqw,120px))}50%{opacity:1}100%{transform:rotate(calc(var(--a) + 15deg)) translateX(min(25cqw,168px))}}
+@keyframes rise{50%{opacity:.87}100%{transform:translate(10px,-75px)}}
+@keyframes pulse{from{opacity:.16}to{opacity:.95}}
+.side .front:after,.side i,.still .front:after,.still .reverse:after,.still .card i,.turned .front i,.card:not(.turned) .reverse i,.card:not(.turned) .reverse:after{display:none}
+.controls{margin:23px 0 14px}.controls div{min-width:215px}#artName{text-transform:uppercase;letter-spacing:3px;margin:5px 0}#info{margin:0}.detail{container-type:inline-size}.detail .card{max-width:350px;margin:auto}
+@media(max-width:850px){#reveal{grid-template-columns:100%}.stage button.card{width:54cqw}.stage{height:64cqw}.actions{gap:6px}.actions button,.deckbar button{padding:8px;font-size:12px}.controls div{min-width:160px}.deckbar{gap:9px}.detail{padding-top:20px}}
+@media(prefers-reduced-motion:reduce){.card *,.stage button.card{animation:none!important;transition:none!important}.card .front:after{display:none}}
+
+.brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.fuin-logo {
+    height: 110px;
+    width: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 0 12px rgba(255, 185, 50, 0.3));
+}
+
+.brand {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 10px 0;
+
+    background:
+        radial-gradient(
+            ellipse at center,
+            rgba(175, 105, 15, 0.18),
+            transparent 70%
+        ),
+        linear-gradient(
+            180deg,
+            #19130d,
+            #0c0a08
+        );
+
+    border-bottom: 1px solid rgba(212, 166, 82, 0.4);
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.6);
+}
+
+.fuin-logo {
+    height: 110px;
+    width: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 0 12px rgba(255,185,50,.3));
+}
+
+body {
+    background:
+        radial-gradient(
+            ellipse at 30% 50%,
+            #382310 0%,
+            transparent 55%
+        ),
+        radial-gradient(
+            ellipse at 80% 30%,
+            #21180d 0%,
+            transparent 45%
+        ),
+        #080808;
+
+    background-attachment: fixed;
+    min-height: 100vh;
+    margin: 0;
+}
+</style>
+<div class="brand">
+    <img src="MARK" alt="FUIN" class="fuin-logo">
+</div>
+<main><section id=reveal>
+<div class=gallery><div class=deckbar><small>Seal Gallery</small><small id=counter></small><button id=fx>Effects</button></div><div class=stage id=stage></div>
+<div class=controls><button id=prev aria-label=Previous>‹</button><div><small id=rarity></small><h3 id=artName></h3></div><button id=next aria-label=Next>›</button></div><div class=actions><button id=flip>Flip card</button><button id=info class=plain>View Codex</button><button id=zoom>Enlarge</button></div></div>
+<div id=drop><div id=welcome><div class=eyebrow>Desktop viewer</div><h1>Reveal Seal</h1><p>Open a FUIN seal to identify its guardian, preview the contents and save the original file.</p>
+<div class=drop><svg viewBox="0 0 48 48"><path d="M6 38V13Q6 10 9 10H19L24 15H39Q42 15 42 18V38Q42 41 39 41H9Q6 41 6 38Z M24 34V21M17 28L24 21 31 28"/></svg><h3>Drop your seal here</h3><p>PNG or WebP · Select all parts for a fragment seal</p><button class=gold id=choose>Choose seals</button></div></div>
+<div id=result hidden><small id=label></small><h3 id=filename></h3><p id=meta></p><div id=preview></div><div id=entries></div><div class=row><button class=gold id=save>Save original</button><button id=again>Open another</button></div><button class=plain id=saveSeal>Save seal</button></div>
+<div id=msg role=status></div><input hidden id=files type=file accept=".png,.webp" multiple></div></section>
+<section id=codex hidden><small>FUIN · Guardian archive</small><h1>Seal Codex</h1><div class=row><input id=search type=search placeholder="Search guardians, elements or lore…" aria-label="Search Codex"><select id=group aria-label="Collection"><option value="">All collections</option></select><select id=tier aria-label="Rarity"><option value="">All rarities</option></select><span id=count></span></div><div id=grid></div></section></main>
+<footer><div>FUIN &nbsp; / &nbsp; Desktop Viewer</div><div>Files stay on your device</div></footer>
+<dialog id=modal><button id=close aria-label=Close>×</button><div id=body></div></dialog>
+<script>/*APP*/</script></html>
