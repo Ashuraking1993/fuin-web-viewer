@@ -592,5 +592,17 @@
     "origin": "FUIN Originals",
     "rarity": "Cosmically Rare",
     "collection": "Founder's Edition"
+  },
+
+  "seal_founder_ya_fei": {
+  "name": "Ya Fei",
+  "title": "Empress of the Crimson Veil",
+  "element": "Crimson Flame",
+  "origin": "FUIN Originals",
+  "collection": "Founder's Edition",
+  "rarity": "Cosmically Rare",
+  "lore": "Among the golden halls of the Celestial Empire, Ya Fei commands a power that even kings dare not challenge. Behind her captivating gaze lies an ancient flame capable of binding the souls of gods."
   }
+
+
 }
