@@ -102,8 +102,19 @@ function render(){
  say('count',grid.childElementCount+' / '+rows.length+' guardians')
 }
 $('search').oninput=$('tier').onchange=$('group').onchange=render
-function page(lib){$('codex').hidden=!lib;$('reveal').hidden=lib;$('library').classList.toggle('on',lib);$('home').classList.toggle('on',!lib);if(lib)render();scrollTo(0,0)}
-$('home').onclick=()=>page(false);$('library').onclick=()=>page(true)
+function page(lib) {
+    $('codex').hidden = !lib;
+    $('reveal').hidden = lib;
+
+    $('library')?.classList.toggle('on', lib);
+    $('home')?.classList.toggle('on', !lib);
+
+    if (lib) render();
+    scrollTo(0, 0);
+}
+
+$('home')?.addEventListener('click', () => page(false));
+$('library')?.addEventListener('click', () => page(true));
 function canvas(img,n){let c=document.createElement('canvas');c.width=c.height=n;let ctx=c.getContext('2d',{willReadFrequently:true});ctx.imageSmoothingQuality='high';ctx.drawImage(img,0,0,n,n);return ctx}
 function signature(img){
  let a=canvas(img,40).getImageData(0,0,40,40).data,out=[]
